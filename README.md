@@ -190,9 +190,17 @@ xgrid();
 | Filter | Expected frequency response |
 |---|---|
 | LPF | Passes frequencies below 100 Hz |
+<img width="1535" height="801" alt="image" src="https://github.com/user-attachments/assets/3355ad7b-8bd1-46ac-9ff0-80460e8a5b6a" />
+
 | HPF | Passes frequencies above 100 Hz |
+<img width="1535" height="807" alt="image" src="https://github.com/user-attachments/assets/a4feaf20-4e49-4934-8e91-d8301cd74840" />
+
 | BPF | Passes frequencies between 100 Hz and 300 Hz |
+<img width="1535" height="812" alt="image" src="https://github.com/user-attachments/assets/1cfe9cde-714d-4741-83e9-9d458ce84983" />
+
 | BSF | Rejects frequencies between 100 Hz and 300 Hz |
+<img width="1535" height="812" alt="image" src="https://github.com/user-attachments/assets/d2a81972-9a1c-4494-8809-befad55c629f" />
+
 
 The Scilab output displays the filter coefficients and the magnitude response in decibels.
 
